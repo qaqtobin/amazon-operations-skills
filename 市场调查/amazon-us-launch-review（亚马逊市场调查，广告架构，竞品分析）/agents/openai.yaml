@@ -1,0 +1,4 @@
+interface:
+  display_name: "亚马逊美国站新品立项与运营评估"
+  short_description: "拆解竞品、评论和广告，测算利润、库存与现金流，制定九十天试销及止损方案"
+  default_prompt: "请使用 $amazon-us-launch-review 核对这款美国站新品与竞品资料，给出立项结论和可编辑的经营测算工作簿。"
